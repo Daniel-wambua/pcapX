@@ -41,7 +41,7 @@ BANNER = r"""
 /_/              /_/
  ╔══════════════════════════════════════════╗
  ║   Automated CTF PCAP Analysis Engine    ║
- ║   tshark · dpkt · binwalk · entropy     ║
+ ║          created by · Havoc             ║
  ╚══════════════════════════════════════════╝
 """.format(version=__version__)
 

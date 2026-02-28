@@ -188,7 +188,7 @@ pcapX generates a structured Markdown report containing:
 /_/              /_/
  ╔══════════════════════════════════════════╗
  ║   Automated CTF PCAP Analysis Engine    ║
- ║   tshark · dpkt · binwalk · entropy     ║
+ ║          created by · Havoc             ║
  ╚══════════════════════════════════════════╝
 
 12:34:56 [INFO] pcapX: pcapX 1.0.0 — analysing challenge.pcap
