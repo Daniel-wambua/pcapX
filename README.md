@@ -91,7 +91,7 @@ pcapX/
 ### Setup
 
 ```bash
-git clone <repo-url> && cd pcapX
+git clone https://github.com/Daniel-wambua/pcapX.git && cd pcapX
 pip install -r requirements.txt
 ```
 
